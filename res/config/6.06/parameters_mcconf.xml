@@ -3757,6 +3757,8 @@ p, li { white-space: pre-wrap; }
             <enumNames>Custom Encoder</enumNames>
             <enumNames>PWM</enumNames>
             <enumNames>PWM + ABI</enumNames>
+            <enumNames>Zettlex</enumNames>
+            <enumNames>Renesas</enumNames>
         </m_sensor_port_mode>
         <m_invert_direction>
             <longName>Invert Motor Direction</longName>
