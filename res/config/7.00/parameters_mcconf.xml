@@ -3821,6 +3821,7 @@ p, li { white-space: pre-wrap; }
             <enumNames>PWM + ABI</enumNames>
             <enumNames>MA782</enumNames>
             <enumNames>AMT22 (SW SPI)</enumNames>
+            <enumNames>MA600A Encoder</enumNames>
         </m_sensor_port_mode>
         <m_invert_direction>
             <longName>Invert Motor Direction</longName>

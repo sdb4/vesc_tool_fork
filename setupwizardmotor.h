@@ -63,7 +63,8 @@ public:
         Sensor_Resolver_AD2S1205,
         Sensor_Encoder_SinCos,
         Sensor_EncoderBiSS,
-        Sensor_EncoderAs5x47u
+        Sensor_EncoderAs5x47u,
+        Sensor_MA600A
     };
 
     SetupWizardMotor(VescInterface *vesc, QWidget *parent = 0);

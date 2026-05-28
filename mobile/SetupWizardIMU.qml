@@ -1209,6 +1209,8 @@ Item {
                 imuType = 4
             }else if(internalTypeString === "LSM6DS3"){
                 imuType = 5
+            }else if(internalTypeString === "ICM45686"){
+                imuType = 6
             }else if(internalTypeString === "-> imu_type_internal \n"){
                 imuString = "Internal: Read error, redo search."
                 imuType = 1
@@ -1221,6 +1223,8 @@ Item {
             imuString = "BMI160"
         }else if(imuType === 5){ //LSM6DS2(tr-c?)
             imuString = "LSM6DS3"
+        }else if(imuType === 6){ //ICM45686
+            imuString = "ICM45686"
         }
     }
 

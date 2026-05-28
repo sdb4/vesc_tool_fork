@@ -1006,8 +1006,10 @@ bool ConfigParams::deSerialize(VByteArray &vb)
 {
     auto signature = vb.vbPopFrontUint32();
 
-    if (signature != getSignature()) {
-        qWarning() << "Invalid signature";
+    const auto signature_expected = getSignature();
+
+    if (signature != signature_expected) {
+        qWarning() << "Invalid signature " << signature << ", we expected " << signature_expected;
         return false;
     }
 
