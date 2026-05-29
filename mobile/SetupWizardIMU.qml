@@ -1209,7 +1209,7 @@ Item {
                 imuType = 4
             }else if(internalTypeString === "LSM6DS3"){
                 imuType = 5
-            }else if(internalTypeString === "ICM45686"){
+            }else if(internalTypeString.startsWith("ICM45686")){
                 imuType = 6
             }else if(internalTypeString === "-> imu_type_internal \n"){
                 imuString = "Internal: Read error, redo search."
